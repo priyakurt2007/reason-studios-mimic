@@ -75,3 +75,4 @@ Reloading replaces the waveform and regenerates detection. Per-slice edits such 
 Reason Studios Mimic is a product of Reason Studios AB. Windows is a trademark of Microsoft Corporation. File format names such as WAV, AIFF, FLAC, and MP3 are referenced for compatibility and belong to their respective owners. Slice maps and project files use Reason Studios' own formats.
 
 <!-- m:a3564ab10c -->
+
